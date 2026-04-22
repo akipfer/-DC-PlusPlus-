@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "[DC]++ - Extensão Não Oficial CRM Datacrazy",
+  "version": "1.0",
+  "description": "DC++ Traz ajustes adicionados ao CRM Datacrazy - bY Tiger Allan por puro prazer e aprendizado. Esta não é uma extensão oficial.",
+  "permissions": ["activeTab", "scripting"],
+"author": "Tiger Allan / allan_tech@datacrazy.io", 
+  "content_scripts": [
+    {
+      "matches": [
+        "https://crm.datacrazy.io/flow/*",
+        "https://crm2.datacrazy.io/flow/*",
+        "https://qa.datacrazy.io/flow/*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}
