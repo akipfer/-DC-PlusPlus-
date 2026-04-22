@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade - [DC++]</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 { color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        h2 { color: #34495e; margin-top: 30px; }
+        p { margin-bottom: 15px; }
+        .footer { margin-top: 50px; font-size: 0.9em; color: #7f8c8d; border-top: 1px solid #eee; pt: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Política de Privacidade</h1>
+        <p>Esta Política de Privacidade descreve como a extensão <strong>[DC++]</strong> lida com as informações do usuário.</p>
+
+        <h2>1. Coleta de Informações</h2>
+        <p>A extensão <strong>[DC++]</strong> foi projetada com foco total na privacidade. Nós <strong>não coletamos, não armazenamos e não transmitimos</strong> nenhum dado pessoal, informações de navegação ou dados sensíveis do usuário para servidores externos.</p>
+
+        <h2>2. Armazenamento Local</h2>
+        <p>Quaisquer configurações ou preferências personalizadas pelo usuário (local do popup e opções de ajuda ativada/desativada) são armazenadas exclusivamente de forma local no seu navegador, utilizando a tecnologia <code>localStorage</code> ou <code>chrome.storage.local</code>. Esses dados nunca saem do seu computador e permanecem sob seu controle total.</p>
+
+        <h2>3. Uso de Permissões</h2>
+        <p>As permissões solicitadas pela extensão (como <em>activeTab</em> ou <em>scripting</em>) são utilizadas unicamente para possibilitar as funcionalidades técnicas de customização visual dos elementos na página em que o usuário está interagindo ativamente.</p>
+
+        <h2>4. Alterações</h2>
+        <p>Esta política pode ser atualizada ocasionalmente. Quaisquer mudanças serão refletidas nesta página.</p>
+
+        <div class="footer">
+            <p><strong>Responsável:</strong> Allan Cristhian Kath Kipfer</p>
+            <p><strong>Contato:</strong> allan.kipfer.tbo@gmail.com</p>
+            <p>Última atualização: Abril de 2024</p>
+            <p>Gostou? Compra um cafézinho -> 073.376.409-60</p>
+
+        </div>
+    </div>
+</body>
+</html>
